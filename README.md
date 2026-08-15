@@ -17,11 +17,15 @@
 
 
 ## 📖 Contents
+- [AI-Assisted Testing Tools](#ai-assisted-testing-tools)
 - [My Other Awesome Lists](#my-other-awesome-lists)
 - [Contributing](#contributing)
 - [Contributors](#contributors)
 
 ## 
+
+### AI-Assisted Testing Tools
+- [agent-qa](https://github.com/vostride/agent-qa) - The self-improving QA agent for software teams, with natural-language web and mobile tests.
 
 ### My Other Awesome Lists
 You can access the my other awesome lists [here](https://cyberthreatdefence.com/my_awesome_lists)
