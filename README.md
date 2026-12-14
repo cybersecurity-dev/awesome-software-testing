@@ -25,10 +25,18 @@ flowchart TB
     ROOT --> EXEC["By Execution"]
     ROOT --> CHANGE["By Change / Release"]
 
+    %% ==========================================
+    %% 1. TESTING LEVELS
+    %% ==========================================
+
     LEVEL --> UNIT["Unit Testing"]
     LEVEL --> INTEGRATION["Integration Testing"]
     LEVEL --> SYSTEM["System Testing"]
     LEVEL --> ACCEPTANCE["Acceptance Testing / UAT"]
+
+    %% ==========================================
+    %% 2. TEST DESIGN AND VISIBILITY
+    %% ==========================================
 
     METHOD --> BLACK["Black-box Testing"]
     METHOD --> WHITE["White-box Testing"]
@@ -37,7 +45,12 @@ flowchart TB
     BLACK --> EQUIV["Equivalence Partitioning"]
     BLACK --> BOUNDARY["Boundary Value Analysis"]
     BLACK --> DECISION["Decision Tables / State Transitions"]
+
     WHITE --> COVERAGE["Statement / Branch / Path Coverage"]
+
+    %% ==========================================
+    %% 3. TESTING OBJECTIVES
+    %% ==========================================
 
     PURPOSE --> FUNCTIONAL["Functional Testing"]
     PURPOSE --> NONFUNCTIONAL["Non-functional Testing"]
@@ -50,10 +63,18 @@ flowchart TB
     NONFUNCTIONAL --> USABILITY["Usability / Accessibility"]
     NONFUNCTIONAL --> RELIABILITY["Reliability / Recovery / Compatibility"]
 
+    %% ==========================================
+    %% 4. EXECUTION APPROACH
+    %% ==========================================
+
     EXEC --> MANUAL["Manual Testing"]
     EXEC --> AUTOMATED["Automated Testing"]
     EXEC --> STATIC["Static Testing: Reviews / Analysis"]
     EXEC --> DYNAMIC["Dynamic Testing: Running Software"]
+
+    %% ==========================================
+    %% 5. CHANGE AND RELEASE TESTING
+    %% ==========================================
 
     CHANGE --> SMOKE["Smoke Testing"]
     CHANGE --> SANITY["Sanity Testing"]
@@ -61,19 +82,34 @@ flowchart TB
     CHANGE --> RETEST["Confirmation / Re-testing"]
     CHANGE --> EXPLORATORY["Exploratory Testing"]
 
+    %% ==========================================
+    %% STYLING
+    %% ==========================================
+
     classDef root fill:#17365d,color:#fff,stroke:#17365d,stroke-width:2px
     classDef category fill:#dbeafe,color:#172554,stroke:#2563eb,stroke-width:1.6px
     classDef leaf fill:#f8fafc,color:#111827,stroke:#94a3b8,stroke-width:1px
 
+    %% Root
     class ROOT root
-    class LEVEL,METHOD,PURPOSE,EXEC,CHANGE category
-    classDef leaf fill:#f8fafc,color:#111827,stroke:#94a3b8
 
+    %% Main categories
+    class LEVEL,METHOD,PURPOSE,EXEC,CHANGE category
+
+    %% Testing levels
     class UNIT,INTEGRATION,SYSTEM,ACCEPTANCE leaf
+
+    %% Test design
     class BLACK,WHITE,GREY,EQUIV,BOUNDARY,DECISION,COVERAGE leaf
+
+    %% Testing objectives
     class FUNCTIONAL,NONFUNCTIONAL,API,CONTRACT leaf
     class PERFORMANCE,SECURITY,USABILITY,RELIABILITY leaf
+
+    %% Execution
     class MANUAL,AUTOMATED,STATIC,DYNAMIC leaf
+
+    %% Change and release
     class SMOKE,SANITY,REGRESSION,RETEST,EXPLORATORY leaf
 ```
 
