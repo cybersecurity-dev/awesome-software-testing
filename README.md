@@ -15,6 +15,67 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+flowchart TB
+    ROOT["Software Testing Types"]
+
+    ROOT --> LEVEL["By Testing Level"]
+    ROOT --> METHOD["By Test Design / Visibility"]
+    ROOT --> PURPOSE["By Objective"]
+    ROOT --> EXEC["By Execution"]
+    ROOT --> CHANGE["By Change / Release"]
+
+    LEVEL --> UNIT["Unit Testing"]
+    LEVEL --> INTEGRATION["Integration Testing"]
+    LEVEL --> SYSTEM["System Testing"]
+    LEVEL --> ACCEPTANCE["Acceptance Testing / UAT"]
+
+    METHOD --> BLACK["Black-box Testing"]
+    METHOD --> WHITE["White-box Testing"]
+    METHOD --> GREY["Grey-box Testing"]
+
+    BLACK --> EQUIV["Equivalence Partitioning"]
+    BLACK --> BOUNDARY["Boundary Value Analysis"]
+    BLACK --> DECISION["Decision Tables / State Transitions"]
+    WHITE --> COVERAGE["Statement / Branch / Path Coverage"]
+
+    PURPOSE --> FUNCTIONAL["Functional Testing"]
+    PURPOSE --> NONFUNCTIONAL["Non-functional Testing"]
+
+    FUNCTIONAL --> API["API / UI / End-to-end"]
+    FUNCTIONAL --> CONTRACT["Contract / Business Rules"]
+
+    NONFUNCTIONAL --> PERFORMANCE["Performance: Load / Stress / Soak"]
+    NONFUNCTIONAL --> SECURITY["Security: SAST / DAST / Penetration"]
+    NONFUNCTIONAL --> USABILITY["Usability / Accessibility"]
+    NONFUNCTIONAL --> RELIABILITY["Reliability / Recovery / Compatibility"]
+
+    EXEC --> MANUAL["Manual Testing"]
+    EXEC --> AUTOMATED["Automated Testing"]
+    EXEC --> STATIC["Static Testing: Reviews / Analysis"]
+    EXEC --> DYNAMIC["Dynamic Testing: Running Software"]
+
+    CHANGE --> SMOKE["Smoke Testing"]
+    CHANGE --> SANITY["Sanity Testing"]
+    CHANGE --> REGRESSION["Regression Testing"]
+    CHANGE --> RETEST["Confirmation / Re-testing"]
+    CHANGE --> EXPLORATORY["Exploratory Testing"]
+
+    classDef root fill:#17365d,color:#fff,stroke:#17365d,stroke-width:2px
+    classDef category fill:#dbeafe,color:#172554,stroke:#2563eb,stroke-width:1.6px
+    classDef leaf fill:#f8fafc,color:#111827,stroke:#94a3b8,stroke-width:1px
+
+    class ROOT root
+    class LEVEL,METHOD,PURPOSE,EXEC,CHANGE category
+    classDef leaf fill:#f8fafc,color:#111827,stroke:#94a3b8
+
+    class UNIT,INTEGRATION,SYSTEM,ACCEPTANCE leaf
+    class BLACK,WHITE,GREY,EQUIV,BOUNDARY,DECISION,COVERAGE leaf
+    class FUNCTIONAL,NONFUNCTIONAL,API,CONTRACT leaf
+    class PERFORMANCE,SECURITY,USABILITY,RELIABILITY leaf
+    class MANUAL,AUTOMATED,STATIC,DYNAMIC leaf
+    class SMOKE,SANITY,REGRESSION,RETEST,EXPLORATORY leaf
+```
 
 ## 📖 Contents
 - [My Other Awesome Lists](#my-other-awesome-lists)
